@@ -1,5 +1,7 @@
 # Master-Research-Project-1
-SPACE-FLoWeR: Integrating Spiking Neural Networks (SNNs) and Test-Time Adaptation (TTA) into a Federal Learning (FL) framework
+SPACE-FLoWeR: Integrating Spiking Neural Networks (SNNs) and Test-Time Adaptation (TTA) into a Federal Learning (FL) framework.
+
+The below repository was used during this project. All code files are copies from this repository. 
 
 # Group-19-Master-Project-Y1S1
 FL, SNNs, and TTA all in one.
