@@ -40,4 +40,5 @@ You can run Flower on Docker too! Check out the [Flower with Docker](https://flo
   - [Flower Slack](https://flower.ai/join-slack/)
   - [Flower Discuss](https://discuss.flower.ai/)
 
-## S
+## Strategy Files
+- Move the init.py and FedAvgTTA.py to the library's serverapp folder in order to utilize the strategies correctly for TTA.
